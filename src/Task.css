@@ -1,0 +1,65 @@
+.containerTask, .containerTaskComplete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+  padding: 15px 20px;
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.containerTask {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+.containerTaskComplete {
+  background-color: #f0fdf4; /* Verde muy claro */
+  border: 1px solid #bbf7d0;
+  opacity: 0.8;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #94a3b8;
+  font-size: 1.2rem;
+}
+
+.notCompleted {
+  text-decoration: none;
+  color: #1e293b;
+  font-size: 1.2rem;
+}
+
+/* Botones dentro de la tarea */
+.btn-task {
+  transition: all 0.3s ease;
+  padding: 8px 15px;
+  font-size: 0.85rem;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+}
+
+.btn-complete {
+  background-color: #10b981; /* Esmeralda */
+  color: white;
+}
+
+.btn-complete:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.btn-delete {
+  background-color: #fee2e2;
+  color: #ef4444;
+}
+
+.btn-delete:hover {
+  background-color: #ef4444;
+  color: white;
+  transform: translateY(-2px);
+}
